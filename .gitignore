@@ -1,0 +1,32 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local config (SDK path, secrets)
+local.properties
+
+# Compiled output / binaries
+bin/
+out/
+*.class
+*.jar
+*.aar
+*.apk
+*.aab
+*.dex
+*.log
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDEs and tools
+.idea/
+*.iml
+.vscode/
+.kilo/
+
+# OS
+.DS_Store
+Thumbs.db
